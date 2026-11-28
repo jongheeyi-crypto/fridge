@@ -1843,7 +1843,7 @@
       '<span class="dd-num">' + esc(monthDay(day.date)) + '</span>' +
       '<span class="dd-wd">' + esc(day.dayLabel || '') + '요일</span>' +
       dayBadge(day.date) +
-      '<span class="day-flag">' + (entry ? '평일 · 유치원 점심 연동' : '주말 · 3가족') + '</span>' +
+      '<span class="day-flag">' + (day.weekend ? '주말 · 3가족' : (entry ? '평일 · 유치원 점심 연동' : '평일 · 유치원 식단표 미반영')) + '</span>' +
       '</div>');
     out.push(weekSlot('breakfast', '🌅 인성이 아침', day.breakfast, entry, true, v.breakfast, w));
     out.push(weekSlot('lunch', day.weekend ? '🍱 주말 점심' : '🥗 엄마 점심', day.lunch, entry, false, v.lunch, w));
